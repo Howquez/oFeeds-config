@@ -48,7 +48,7 @@ Important considerations:
 - Once all slots are filled, no new participants can join the study
 - Standard sessions support up to **400 slots**
 - Sessions of up to **1,000 slots** are available upon authentication with an approved email address and password — contact us if you need access
-- For very large samples, consider [deploying](deployment.qmd#sec-deploy) DICE yourself
+- For very large samples, consider [deploying](deployment.qmd#sec-deployment) DICE yourself
 
 ::: {.callout-important}
 ## Keep Test Sessions Small

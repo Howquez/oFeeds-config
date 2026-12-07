@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>5&nbsp; Deploy DICE yourself – Documentation</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -69,15 +72,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="./cases.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5e7ad547044776d59bf9b59a51f66bb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-bdbfc9966d7d49eea578e3b619d3ca2a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -209,13 +211,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#extract-the-provided-otree-project" id="toc-extract-the-provided-otree-project" class="nav-link" data-scroll-target="#extract-the-provided-otree-project"><span class="header-section-number">5.3</span> Extract the Provided oTree Project</a></li>
   <li><a href="#running-the-experiment-locally" id="toc-running-the-experiment-locally" class="nav-link" data-scroll-target="#running-the-experiment-locally"><span class="header-section-number">5.4</span> Running the experiment locally</a></li>
   <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting"><span class="header-section-number">5.5</span> Troubleshooting</a></li>
-  <li><a href="#server-setup" id="toc-server-setup" class="nav-link" data-scroll-target="#server-setup"><span class="header-section-number">6</span> Server setup</a>
+  <li><a href="#server-setup" id="toc-server-setup" class="nav-link" data-scroll-target="#server-setup"><span class="header-section-number">5.6</span> Server setup</a></li>
+  <li><a href="#basic-server-setup-with-heroku" id="toc-basic-server-setup-with-heroku" class="nav-link" data-scroll-target="#basic-server-setup-with-heroku"><span class="header-section-number">5.7</span> Basic server setup with <em>Heroku</em></a>
   <ul class="collapse">
-  <li><a href="#basic-server-setup-with-heroku" id="toc-basic-server-setup-with-heroku" class="nav-link" data-scroll-target="#basic-server-setup-with-heroku"><span class="header-section-number">6.1</span> Basic server setup with <em>Heroku</em></a>
-  <ul class="collapse">
-  <li><a href="#server-performance" id="toc-server-performance" class="nav-link" data-scroll-target="#server-performance"><span class="header-section-number">6.1.1</span> Server performance</a></li>
-  <li><a href="#general-tips" id="toc-general-tips" class="nav-link" data-scroll-target="#general-tips"><span class="header-section-number">6.1.2</span> General tips</a></li>
-  </ul></li>
+  <li><a href="#server-performance" id="toc-server-performance" class="nav-link" data-scroll-target="#server-performance"><span class="header-section-number">5.7.1</span> Server performance</a></li>
+  <li><a href="#general-tips" id="toc-general-tips" class="nav-link" data-scroll-target="#general-tips"><span class="header-section-number">5.7.2</span> General tips</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -311,8 +311,8 @@ Note
 </div>
 </div>
 </section>
-<section id="server-setup" class="level1" data-number="6">
-<h1 data-number="6"><span class="header-section-number">6</span> Server setup</h1>
+<section id="server-setup" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="server-setup"><span class="header-section-number">5.6</span> Server setup</h2>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -333,19 +333,20 @@ Note
 <li>You want to launch your app to users on the internet: Use <em>Heroku.</em></li>
 <li>You want the easiest setup: Again, we recommend <em>Heroku.</em></li>
 </ul>
-<section id="basic-server-setup-with-heroku" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="basic-server-setup-with-heroku"><span class="header-section-number">6.1</span> Basic server setup with <em>Heroku</em></h2>
+</section>
+<section id="basic-server-setup-with-heroku" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="basic-server-setup-with-heroku"><span class="header-section-number">5.7</span> Basic server setup with <em>Heroku</em></h2>
 <p><a href="https://dashboard.heroku.com/apps">Heroku</a> is a commercial cloud hosting provider. It is the simplest way to deploy oTree.</p>
-<p>The Heroku free plan is sufficient for testing your app, but once you are ready to launch a study, you should upgrade to a paid server, which can handle more traffic. However, Heroku is quite inexpensive, because you only pay for the time you actually use it. If you run a study for only 1 day, you can turn off your dynos and addons, and then you only pay 1/30 of the monthly cost. Often this means you can run a study for just a few dollars.</p>
+<p>Heroku no longer offers a free plan, but its smallest paid tiers are sufficient for testing your app. Once you are ready to launch a study, you may want to upgrade to a larger server, which can handle more traffic. Heroku is quite inexpensive, because you only pay for the time you actually use it. If you run a study for only 1 day, you can turn off your dynos and addons, and then you only pay 1/30 of the monthly cost. Often this means you can run a study for just a few dollars.</p>
 <p>To deploy to Heroku, you should use <a href="https://www.otreehub.com/">oTree Hub</a>, which automates your server setup and ensures your server is correctly configured.</p>
 <p>oTree Hub also offers error/performance monitoring.</p>
-<section id="server-performance" class="level3" data-number="6.1.1">
-<h3 data-number="6.1.1" class="anchored" data-anchor-id="server-performance"><span class="header-section-number">6.1.1</span> Server performance</h3>
+<section id="server-performance" class="level3" data-number="5.7.1">
+<h3 data-number="5.7.1" class="anchored" data-anchor-id="server-performance"><span class="header-section-number">5.7.1</span> Server performance</h3>
 <p>Heroku offers different performance tiers for resources such as your dyno and database. What tier you need depends on how much traffic your app will get, and how it is coded.</p>
 <p>Performance is a complicated subject since there are many factors that affect performance. oTree Hub’s Pro plan has a “monitor” section that will analyze your logs to identify performance issues.</p>
 </section>
-<section id="general-tips" class="level3" data-number="6.1.2">
-<h3 data-number="6.1.2" class="anchored" data-anchor-id="general-tips"><span class="header-section-number">6.1.2</span> General tips</h3>
+<section id="general-tips" class="level3" data-number="5.7.2">
+<h3 data-number="5.7.2" class="anchored" data-anchor-id="general-tips"><span class="header-section-number">5.7.2</span> General tips</h3>
 <ul>
 <li>Upgrade oTree to the latest version</li>
 <li>With the higher dyno tiers, Heroku provides a “Metrics” tab. Look at “Dyno load”. If users are experiencing slow page load times and your dyno load stays above 1, then you should get a faster dyno. (But don’t run more than 1 web dyno.)</li>
@@ -353,7 +354,6 @@ Note
 </ul>
 
 
-</section>
 </section>
 </section>
 

@@ -92,7 +92,7 @@ If you encounter any specific errors or issues with the provided experiment, con
 :::
 
 
-# Server setup
+## Server setup
 
 ::: {.callout-note}
 The following text copies and summarizes  oTree's [official documentation](https://otree.readthedocs.io/en/latest/server/intro.html#server-setup).
@@ -111,7 +111,7 @@ Choose which option you need:
 
 [Heroku](https://dashboard.heroku.com/apps) is a commercial cloud hosting provider. It is the simplest way to deploy oTree.
 
-The Heroku free plan is sufficient for testing your app, but once you are ready to launch a study, you should upgrade to a paid server, which can handle more traffic. However, Heroku is quite inexpensive, because you only pay for the time you actually use it. If you run a study for only 1 day, you can turn off your dynos and addons, and then you only pay 1/30 of the monthly cost. Often this means you can run a study for just a few dollars.
+Heroku no longer offers a free plan, but its smallest paid tiers are sufficient for testing your app. Once you are ready to launch a study, you may want to upgrade to a larger server, which can handle more traffic. Heroku is quite inexpensive, because you only pay for the time you actually use it. If you run a study for only 1 day, you can turn off your dynos and addons, and then you only pay 1/30 of the monthly cost. Often this means you can run a study for just a few dollars.
 
 To deploy to Heroku, you should use [oTree Hub](https://www.otreehub.com/), which automates your server setup and ensures your server is correctly configured.
 

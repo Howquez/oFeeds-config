@@ -1,15 +1,15 @@
 Scope	Column	Type	Example	Description
 design	condition	text or numeric	A	Required. Unique identifier for the condition (e.g., "A" / "B" or 1 / 2). The app creates the same number of conditions as unique values and randomly assigns participants to them.
 design	sequence	numeric	1	Optional. Defines the order in which posts are displayed (ascending). If missing, random integers are assigned per participant, leading to between-subject randomization.
-design	commented_post	boolean	0	Optional (Legacy for Twitter only). If 1, this post is displayed at the top of the feed and all other posts appear as comments beneath it. Defaults to 0 if missing.
+design	commented_post	boolean	0	Optional. Currently not supported: leave empty or set to 0 (a 1 currently prevents participants from submitting the feed). Legacy feature for Twitter only: if 1, this post is displayed at the top of the feed and all other posts appear as comments beneath it.
 post	doc_id	numeric	1	Required. Unique numeric identifier for each post. Must be an integer (e.g., 1, 2, 3).
-post	datetime	text	01.03.22 06:00	Required. The time a post was published, formatted as dd.mm.yyyy hh:mm:ss.
+post	datetime	text	01.03.22 06:00	Required. The time a post was published, formatted as dd.mm.yy hh:mm (e.g., 01.03.22 06:00). ISO format (YYYY-MM-DD HH:MM) also works.
 post	text	text	Just experienced the most incredible sunrise... #Yosemite #NatureLovers	Required. Content of the post. Can contain hashtags, emojis, and URLs.
-post	media	text	https://images.unsplash.com/photo-1472396961693...	Required. Direct (raw) URL to an image file (.jpg, .png, .gif, or .webp). Posts without a media URL are not displayed in Instagram and Stories feeds.
+post	media	text	https://images.unsplash.com/photo-1472396961693...	Required for Instagram and Stories feeds (posts without a media URL are not displayed there); optional for Twitter and LinkedIn. Direct (raw) URL to an image file (.jpg, .png, .gif, or .webp).
 post	alt_text	text	Sunset illuminates Half Dome...	Optional. Accessibility description of the media element.
-post	likes	numeric	15	Required. Number of likes the post has received. Defaults to 0 if missing.
-post	reposts	numeric	6	Required. Number of reposts the post has received. Defaults to 0 if missing.
-post	replies	numeric	2	Required. Number of replies the post has received. Defaults to 0 if missing.
+post	likes	numeric	15	Optional. Number of likes the post has received. Defaults to 0 if empty.
+post	reposts	numeric	6	Optional. Number of reposts the post has received. Defaults to 0 if empty.
+post	replies	numeric	2	Optional. Number of replies the post has received. Defaults to 0 if empty.
 post	sponsored	boolean	0	Optional. If 1, the post is displayed as a sponsored/promoted post. Defaults to 0 if missing.
 post	target	text	https://example.com	Conditionally required. URL of the landing page for sponsored posts. Must be provided if sponsored = 1.
 user	username	text	NatureFanatic	Required. The display name of the post's author.

@@ -8,10 +8,10 @@ import re
 import numpy as np
 from typing import Dict, Any, Tuple, Optional
 from json import JSONEncoder
+from pathlib import Path
 from dotenv import load_dotenv
 
-# Load environment variables from .env file
-load_dotenv()
+load_dotenv(Path.home() / ".config" / "otree" / ".env")
 
 app = Flask(__name__)
 
@@ -480,6 +480,19 @@ def test_csv():
 
         if missing_required:
             errors.append(f"Missing required columns: {', '.join(missing_required)}")
+
+        # commented_post = 1 switches DICE to a legacy "thread" template that currently
+        # prevents participants from submitting the feed (see DICE/TODO.md).
+        if 'commented_post' in csv_data.columns:
+            commented = csv_data['commented_post'].fillna('').str.strip().isin(['1', '1.0'])
+            if commented.any():
+                ids = csv_data.loc[commented, 'doc_id'].tolist() if 'doc_id' in csv_data.columns else []
+                id_info = f" (doc_id: {', '.join(map(str, ids))})" if ids else ""
+                errors.append(
+                    f"'commented_post' is set to 1 in {int(commented.sum())} row(s){id_info}. "
+                    "This option is currently not supported and prevents participants from submitting the feed. "
+                    "Please set it to 0 or leave it empty."
+                )
 
         # Validate datetime format (similar to oTree preprocessing)
         datetime_col = 'datetime'

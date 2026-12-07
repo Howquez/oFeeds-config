@@ -16,15 +16,29 @@ Once your stimuli are ready, the [Launch a Study](dice-app.qmd#sec-launch) chapt
 
 The [Data](data.qmd#sec-data) chapter then explains how to work with the data DICE collects, including dwell time measurements and user interactions. You'll learn about data structure, processing, and how to combine DICE data with your survey responses.
 
-We've included two detailed [Case Studies](cases.qmd#sec-cases) that demonstrate DICE's capabilities in real research scenarios: one investigating ad recall and position effects, and another examining brand safety in social media advertising. For researchers interested in advanced implementations, the [Deployment](deployment.qmd#sec-deploy) chapter provides guidance for hosting DICE on your own servers.
+We've included two detailed [Case Studies](cases.qmd#sec-cases) that demonstrate DICE's capabilities in real research scenarios: one examining brand safety and context effects in social media advertising, and another investigating ad recall and position effects. For researchers interested in advanced implementations, the [Deployment](deployment.qmd#sec-deployment) chapter provides guidance for hosting DICE on your own servers.
 
 ## Getting Help
 If you need assistance with DICE, you have several options available:
 
+::: {.callout-tip}
+## Something doesn't work?
+The error messages oTree displays (e.g., when you test your study and the feed fails to load or cannot be submitted) are often not very descriptive. In most cases, the cause is a problem with your stimuli, that is, your CSV file or Google Sheet. An AI assistant such as Claude is quite good at finding such problems if you share your stimuli together with a link to the [stimuli documentation](https://www.dice-app.org/docs/stimuli.html). If you contact us, please always include a URL to your stimuli so we can assess them.
+:::
+
 - Explore the documentation chapters
 - Review the case studies for practical examples
-- Visit our GitHub repository for additional resources
-- Contact the DICE team for technical support
+- Ask (and answer) questions in our [GitHub Discussions](https://github.com/Howquez/DICE/discussions)
+- Visit our [GitHub repository](https://github.com/Howquez/DICE) for additional resources
+- Contact the DICE team via the "Get Help" button on [dice-app.org](https://www.dice-app.org/)
+
+## How to Cite
+
+If you use DICE in your research, please cite
+
+> Roggenkamp, H., Boegershausen, J., & Hildebrand, C. (2026). DICE: Advancing Social Media Research Through Digital In-Context Experiments. *Journal of Marketing*. [https://doi.org/10.1177/00222429251371702](https://doi.org/10.1177/00222429251371702)
+
+as well as oTree [@oTree], on which DICE is built.
 
 <!--
 Please cite as

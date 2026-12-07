@@ -4,7 +4,7 @@
 
 Beyond social media (e.g., Twitter or LinkedIn-style) feeds, the app could be adapted to study various social media formats or, more broadly, other digital platforms. We have developed preliminary versions of news and shopping feeds using the DICE app’s framework, demonstrating its flexibility and customizability.
 
-You can download the corresponding `*.otreezip` files below. The [Deployment](deployment.qmd#sec-deploy) chapter provides guidance for hosting these apps either locally or on your own server.
+You can download the corresponding `*.otreezip` files below. The [Deployment](deployment.qmd#sec-deployment) chapter provides guidance for hosting these apps either locally or on your own server.
 
 <a href="https://www.dice-app.org/static/extension-news-feed.otreezip" class="btn btn-outline-primary btn-sm" role="button">Download News Feed</a>
 <a href="https://www.dice-app.org/static/extension-shopping-feed.otreezip" class="btn btn-outline-primary btn-sm" role="button">Download Shopping Feed</a>
