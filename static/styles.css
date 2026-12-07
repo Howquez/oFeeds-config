@@ -320,3 +320,20 @@ body {
     border-color: #999;
     color: #1a1a1a;
 }
+
+/* Hero "Paper" button: indigo → pink gradient.
+   Hover/active behave like Bootstrap's other buttons: the fill just gets darker, no movement. */
+.btn-paper {
+    color: #fff;
+    border: 1px solid transparent; /* keeps height equal to the outline buttons */
+    background-image: linear-gradient(135deg, #6610f2 0%, #d63384 100%);
+}
+.btn-paper:hover,
+.btn-paper:focus-visible {
+    color: #fff;
+    background-image: linear-gradient(135deg, #520dc2 0%, #ab296a 100%);
+}
+.btn-paper:active {
+    color: #fff;
+    background-image: linear-gradient(135deg, #3d0a91 0%, #801f4f 100%);
+}
